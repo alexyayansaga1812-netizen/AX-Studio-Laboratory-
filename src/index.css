@@ -596,6 +596,8 @@ ul { list-style: none; }
   user-select: none;
   pointer-events: none;
   white-space: nowrap;
+  overflow: hidden;
+  max-width: 100%;
 }
 .story-grid {
   display: grid;
@@ -657,10 +659,12 @@ ul { list-style: none; }
   font-weight: 700;
 }
 .story-paragraph p {
-  font-size: 1.05rem;
+  font-size: clamp(0.88rem, 2.5vw, 1.05rem);
   line-height: 1.7;
   color: var(--white-dim);
   margin: 0;
+  word-break: break-word;
+  overflow-wrap: break-word;
 }
 .highlight-text {
   color: var(--white);
@@ -681,13 +685,15 @@ ul { list-style: none; }
 .pulse-badge {
   font-family: var(--font-mono);
   font-size: 0.6rem;
-  letter-spacing: 0.25em;
+  letter-spacing: 0.15em;
   color: var(--white-mute);
   text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 .highlight-brand .story-statement {
   font-family: var(--font-display);
-  font-size: 1.8rem;
+  font-size: clamp(1.3rem, 5vw, 1.8rem);
   font-weight: 700;
   color: var(--white);
   letter-spacing: -0.02em;
@@ -739,13 +745,15 @@ ul { list-style: none; }
 }
 .terminal-text-highlight {
   font-family: var(--font-display);
-  font-size: 1.35rem;
+  font-size: clamp(0.95rem, 3.5vw, 1.35rem);
   font-weight: 700;
   line-height: 1.4;
   color: var(--white);
   text-align: center;
   margin: 0;
   letter-spacing: -0.01em;
+  word-break: break-word;
+  overflow-wrap: break-word;
 }
 .sound-visualizer-mini {
   display: flex;
@@ -799,7 +807,7 @@ ul { list-style: none; }
 }
 .story-logo-frame {
   position: relative;
-  padding: 48px;
+  padding: clamp(24px, 6vw, 48px);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   background: var(--lab-gray);
@@ -1283,13 +1291,47 @@ ul { list-style: none; }
   .floating-social { display: none; }
   .tab-btn { padding: 16px 18px; font-size: 0.6rem; }
   .drawer { width: 100vw; }
-  .story-grid { grid-template-columns: 1fr; }
+  .story-grid { grid-template-columns: 1fr; gap: 32px; }
   .footer__inner { flex-direction: column; align-items: flex-start; }
   .hero__title { font-size: clamp(2.5rem, 12vw, 5rem); }
+
+  /* Story section mobile fixes */
+  .story-section { padding: 80px 0; }
+  .story-section::before { display: none; }
+  .story-title { font-size: clamp(2rem, 8vw, 3.5rem); }
+  .story-paragraph { gap: 12px; }
+  .story-para-number { font-size: 0.6rem; min-width: 24px; flex-shrink: 0; }
+  .story-content-flow { gap: 20px; }
+  .story-divider-pulse { gap: 10px; }
+  .terminal-header { padding: 8px 12px; }
+  .terminal-title {
+    font-size: 0.5rem;
+    max-width: 160px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .terminal-body { padding: 16px; }
+  .story-logo { width: clamp(100px, 40vw, 160px); }
+  .story-stats { grid-template-columns: repeat(3, 1fr); }
+  .stat-value { font-size: 1.2rem; }
+  .stat-label { font-size: 0.5rem; }
+  .story-eyebrow { font-size: 0.55rem; letter-spacing: 0.2em; }
 }
 @media (max-width: 480px) {
   .container { padding: 0 16px; }
   .drop-notify { flex-direction: column; }
   .drop-notify input { width: 100%; }
   .size-grid { grid-template-columns: repeat(4, 1fr); }
+
+  /* Extra story fixes for very small screens */
+  .story-section { padding: 60px 0; }
+  .story-title { font-size: clamp(1.8rem, 9vw, 2.8rem); }
+  .story-paragraph p { font-size: 0.88rem; }
+  .highlight-brand .story-statement { font-size: 1.2rem; }
+  .terminal-text-highlight { font-size: 0.9rem; }
+  .pulse-badge { letter-spacing: 0.1em; font-size: 0.55rem; }
+  .story-logo-frame { padding: 20px; }
+  .story-stats { gap: 1px; }
+  .floating-order-btn { padding: 10px 14px; font-size: 0.62rem; }
 }
