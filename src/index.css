@@ -592,37 +592,23 @@ ul { list-style: none; }
   padding: 120px 0;
   position: relative;
   overflow: hidden;
+  overflow-x: clip;
   border-top: 1px solid var(--border);
-  max-width: 100vw;
-}
-.story-section::before {
-  content: 'HISTORIA';
-  position: absolute;
-  top: 60px; left: -20px;
-  font-family: var(--font-display);
-  font-size: clamp(6rem, 18vw, 16rem);
-  font-weight: 800;
-  color: rgba(255,255,255,0.025);
-  letter-spacing: -0.05em;
-  user-select: none;
-  pointer-events: none;
-  white-space: nowrap;
-  overflow: hidden;
-  max-width: 100%;
 }
 .story-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 80px;
   align-items: center;
-}
-@media (max-width: 768px) {
-  .story-grid { grid-template-columns: 1fr; gap: 40px; }
+  width: 100%;
+  min-width: 0;
 }
 .story-left {
   position: relative;
   min-width: 0;
+  max-width: 100%;
   overflow: hidden;
+  overflow-x: clip;
 }
 .story-eyebrow {
   font-family: var(--font-mono);
@@ -634,6 +620,8 @@ ul { list-style: none; }
   display: flex;
   align-items: center;
   gap: 12px;
+  max-width: 100%;
+  overflow: hidden;
 }
 .story-eyebrow::after {
   content: '';
@@ -641,6 +629,7 @@ ul { list-style: none; }
   flex: 1;
   height: 1px;
   background: var(--border-glow);
+  min-width: 0;
 }
 .story-title {
   font-family: var(--font-display);
@@ -649,18 +638,27 @@ ul { list-style: none; }
   letter-spacing: -0.03em;
   line-height: 0.95;
   margin-bottom: 32px;
+  max-width: 100%;
+  overflow-wrap: break-word;
+  word-break: break-word;
 }
 .story-content-flow {
   display: flex;
   flex-direction: column;
   gap: 28px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
 }
 .story-paragraph {
   display: flex;
-  gap: 16px;
+  gap: 12px;
   align-items: flex-start;
   min-width: 0;
   width: 100%;
+  max-width: 100%;
+  overflow: hidden;
 }
 .story-para-number {
   font-family: var(--font-mono);
@@ -673,6 +671,7 @@ ul { list-style: none; }
   border: 1px solid var(--border);
   font-weight: 700;
   flex-shrink: 0;
+  white-space: nowrap;
 }
 .story-paragraph p {
   font-size: clamp(0.88rem, 2.5vw, 1.05rem);
@@ -683,6 +682,7 @@ ul { list-style: none; }
   overflow-wrap: break-word;
   min-width: 0;
   flex: 1;
+  max-width: 100%;
 }
 .highlight-text {
   color: var(--white);
@@ -692,8 +692,11 @@ ul { list-style: none; }
 .story-divider-pulse {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 8px;
   margin: 12px 0;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
 }
 .pulse-line {
   flex: 1;
