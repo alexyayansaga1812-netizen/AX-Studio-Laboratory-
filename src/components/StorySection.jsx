@@ -14,7 +14,7 @@ export default function StorySection() {
             <p className="story-eyebrow">Origen // Historia</p>
             <h2 className="story-title">
               Cada prenda,<br />
-              <span style={{ color: 'var(--white-mute)' }}>un experimento.</span>
+              <span>un experimento.</span>
             </h2>
 
             <div className="story-content-flow">

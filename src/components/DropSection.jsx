@@ -77,8 +77,8 @@ export default function DropSection() {
           </button>
         </form>
       ) : (
-        <p className="drop-tag" style={{ marginTop: 40 }} role="status" aria-live="assertive">
-          <span className="led" style={{ background: '#4ade80' }} aria-hidden="true" />
+        <p className="drop-tag" style={{ marginTop: 12 }} role="status" aria-live="assertive">
+          <span className="led" style={{ background: '#45ad58' }} aria-hidden="true" />
           Registrado — Serás el primero en saberlo
         </p>
       )}
