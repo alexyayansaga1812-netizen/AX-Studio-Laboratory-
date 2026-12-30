@@ -131,10 +131,10 @@ export default function OrderDrawer({
 
   const handleApplyCoupon = () => {
     const code = couponInput.trim().toUpperCase();
-    if (code === 'AXLAB' || code === 'REVENTA') {
+    if (code === '4UONE' || code === 'AXLAB' || code === 'REVENTA') {
       setCouponApplied(true);
     } else {
-      alert('Código no válido. Usa el código AXLAB para obtener -5% de descuento.');
+      alert('Código no válido. Usa el código 4UONE para obtener -5% de descuento.');
     }
   };
 
@@ -146,7 +146,7 @@ export default function OrderDrawer({
     }
 
     const lines = [
-      '🛒 *PEDIDO TIENDA — AX STUDIO LABORATORY*',
+      '🛒 *PEDIDO TIENDA — 4U-ONE MULTIBRAND STORE*',
       '─────────────────',
       `👤 Cliente: ${customerName.trim()}`,
       '',
@@ -156,7 +156,7 @@ export default function OrderDrawer({
       ),
       '─────────────────',
       `Subtotal: ${formatMoney(subtotal)} MXN`,
-      couponApplied ? `Descuento (-5% ${couponInput.trim().toUpperCase() || 'AXLAB'}): -${formatMoney(discount)} MXN` : null,
+      couponApplied ? `Descuento (-5% ${couponInput.trim().toUpperCase() || '4UONE'}): -${formatMoney(discount)} MXN` : null,
       `*Total estimado: ${formatMoney(total)} MXN*`,
       remainingForFreeShip === 0 ? '🚚 ¡Aplica para ENVÍO GRATIS!' : '🚚 Envío por cotizar / confirmar',
       cartNotes.trim() ? `📝 Notas: ${cartNotes.trim()}` : null,
@@ -182,7 +182,7 @@ export default function OrderDrawer({
     }
 
     const lines = [
-      '🧪 *PEDIDO AX ROPA — AX STUDIO LABORATORY*',
+      '✨ *PEDIDO ROPA — 4U-ONE MULTIBRAND STORE*',
       '─────────────────',
       `👤 Nombre: ${form.name || 'No especificado'}`,
       `📦 Categoría: ${form.category || 'No especificada'}`,
@@ -227,7 +227,7 @@ export default function OrderDrawer({
             <h2 className="drawer-title">
               {drawerTab === 'cart' ? `Mi Carrito (${totalItems})` : 'Pedido AX Ropa'}
             </h2>
-            <p className="drawer-label">AX Studio Laboratory — Envío por WhatsApp</p>
+            <p className="drawer-label">4U-ONE Multibrand Store — Envío por WhatsApp</p>
           </div>
           <button
             type="button"
@@ -345,7 +345,7 @@ export default function OrderDrawer({
                         id="cart-coupon"
                         type="text"
                         className="field-input"
-                        placeholder="AXLAB"
+                        placeholder="4UONE"
                         value={couponInput}
                         onChange={(e) => setCouponInput(e.target.value)}
                         disabled={couponApplied}

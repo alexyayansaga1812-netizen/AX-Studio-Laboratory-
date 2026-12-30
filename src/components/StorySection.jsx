@@ -5,7 +5,7 @@ export default function StorySection() {
     <section
       id="historia"
       className="story-section"
-      aria-label="Historia de la marca AX Studio Laboratory"
+      aria-label="Historia de la marca 4U-ONE Multibrand Store"
     >
       <div className="container">
         <div className="story-grid">
@@ -70,11 +70,11 @@ export default function StorySection() {
                 </div>
                 <div className="terminal-body">
                   <p className="terminal-text-highlight">
-                    "AX Studio Lab no es ropa. Es tu volumen, cuando no puedes subirlo."
+                    "4U-ONE no es solo ropa. Es tu estilo, cuando quieres hacerte notar."
                   </p>
                   
                   {/* Visualizador de espectro interactivo */}
-                  <div className="sound-visualizer-mini" aria-hidden="true" title="Espectro de frecuencia AX Studio Lab">
+                  <div className="sound-visualizer-mini" aria-hidden="true" title="Espectro de frecuencia 4U-ONE">
                     <span className="bar bar-1"></span>
                     <span className="bar bar-2"></span>
                     <span className="bar bar-3"></span>
@@ -97,16 +97,16 @@ export default function StorySection() {
           <div className="story-logo-container">
             <div className="story-logo-frame" aria-hidden="true">
               <img
-                src="/assets/logo-dark.png"
-                alt="AX Studio Laboratory logotipo"
+                src="/assets/banner-4u-one.jpg"
+                alt="4U-ONE Multibrand Store logotipo"
                 className="story-logo"
               />
             </div>
 
             <div className="story-stats" role="list" aria-label="Cifras del estudio">
               <div className="stat-card" role="listitem">
-                <span className="stat-value">AX</span>
-                <span className="stat-label">Studio Lab</span>
+                <span className="stat-value">4U-ONE</span>
+                <span className="stat-label">Multibrand</span>
               </div>
               <div className="stat-card" role="listitem">
                 <span className="stat-value">01</span>

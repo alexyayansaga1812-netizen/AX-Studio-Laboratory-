@@ -14,12 +14,12 @@ export default function Footer({ onOpenCart, onOpenApparelOrder, onSelectCategor
         <div className="footer__grid">
           <div>
             <img
-              src="/assets/logo-dark.png"
-              alt="AX Studio Laboratory"
+              src="/assets/logo-4u-one.png"
+              alt="4U-ONE® Multibrand Store"
               className="footer__logo"
             />
             <p className="footer__desc">
-              AX Studio Laboratory — Laboratorio de diseño urbano experimental y catálogo de mayoreo y menudeo en México. Cada pieza, un experimento.
+              4U-ONE® Multibrand Store — Wear Your Style. Catálogo de mayoreo y menudeo en México con diseño urbano, tecnología, perfumes, gorras y sneakers.
             </p>
             <div className="footer__payments" aria-label="Métodos de pago">
               <span className="pay-pill">Visa</span>
@@ -43,9 +43,9 @@ export default function Footer({ onOpenCart, onOpenApparelOrder, onSelectCategor
           </div>
 
           <div>
-            <h4 className="footer__heading">AX Studio Lab</h4>
+            <h4 className="footer__heading">4U-ONE®</h4>
             <ul className="footer__list">
-              <li><button type="button" className="footer__link" onClick={() => jump('ax-apparel')}>AX Ropa &amp; DROP</button></li>
+              <li><button type="button" className="footer__link" onClick={() => jump('ax-apparel')}>4U-ONE Ropa &amp; DROP</button></li>
               <li><button type="button" className="footer__link" onClick={() => jump('historia')}>Nuestra Historia</button></li>
               <li><button type="button" className="footer__link" onClick={() => jump('calculadora')}>Calculadora de ganancias</button></li>
               <li><button type="button" className="footer__link" onClick={onOpenApparelOrder}>Pedido personalizado</button></li>
@@ -76,7 +76,7 @@ export default function Footer({ onOpenCart, onOpenApparelOrder, onSelectCategor
         </div>
 
         <div className="footer__bottom">
-          <p>© {year} AX Studio Laboratory. Todos los derechos reservados.</p>
+          <p>© {year} 4U-ONE® Multibrand Store. Todos los derechos reservados.</p>
           <p>Envíos a todo México · Pedidos directos por WhatsApp</p>
         </div>
       </div>

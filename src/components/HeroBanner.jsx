@@ -10,7 +10,7 @@ export default function HeroBanner({ featuredProducts, onExploreCatalog, onOpenA
     {
       id: 'mayoreo',
       theme: '',
-      eyebrow: 'AX Studio Laboratory — Nuevo Catálogo',
+      eyebrow: '4U-ONE® Multibrand Store — Nuevo Catálogo',
       icon: Flame,
       titleBefore: 'Compra barato y ',
       titleAccent: 'revende al doble',
@@ -29,12 +29,12 @@ export default function HeroBanner({ featuredProducts, onExploreCatalog, onOpenA
     {
       id: 'ax-lab',
       theme: 'hero-banner--light',
-      eyebrow: 'AX Studio Laboratory — Esencia Original',
+      eyebrow: '4U-ONE® — Wear Your Style',
       icon: Sparkles,
       titleBefore: 'Diseño urbano ',
       titleAccent: 'experimental',
       subtitle: 'No es ropa. Es un laboratorio de identidad. Cada pieza, un experimento. Cada drop, un evento. Explora sudaderas, playeras y oversize personalizadas.',
-      primaryLabel: 'Explorar AX Ropa & Drop',
+      primaryLabel: 'Explorar 4U-ONE Ropa & Drop',
       primaryAction: onOpenApparel,
       secondaryLabel: 'Pedido personalizado',
       secondaryAction: onOpenCustomOrder,
@@ -59,7 +59,7 @@ export default function HeroBanner({ featuredProducts, onExploreCatalog, onOpenA
       secondaryAction: () => document.getElementById('calculadora')?.scrollIntoView({ behavior: 'smooth' }),
       stats: [
         { val: '3 sem', label: 'Garantía incluida' },
-        { val: '-5%', label: 'Código AXLAB' },
+        { val: '-5%', label: 'Código 4UONE' },
         { val: '24/7', label: 'Atención WhatsApp' },
       ],
       cards: featuredProducts.slice(8, 12),
@@ -77,7 +77,7 @@ export default function HeroBanner({ featuredProducts, onExploreCatalog, onOpenA
   const Icon = current.icon;
 
   return (
-    <section className="hero-store" id="inicio" aria-label="Destacados AX Studio Laboratory">
+    <section className="hero-store" id="inicio" aria-label="Destacados 4U-ONE Multibrand Store">
       <div className="container">
         <div className={`hero-banner ${current.theme}`}>
           <div className="hero-banner__bg-grid" aria-hidden="true" />

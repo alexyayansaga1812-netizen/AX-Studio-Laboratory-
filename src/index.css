@@ -193,11 +193,10 @@ input, select, textarea { font-family: inherit; }
   flex-shrink: 0;
 }
 .header__logo {
-  height: 44px;
-  width: 44px;
-  object-fit: cover;
-  border-radius: 10px;
-  mix-blend-mode: multiply;
+  height: 30px;
+  width: auto;
+  max-width: 155px;
+  object-fit: contain;
 }
 .header__brand-text {
   display: flex;
@@ -1804,9 +1803,10 @@ input, select, textarea { font-family: inherit; }
   box-shadow: var(--shadow-sm);
 }
 .story-logo {
-  width: 220px;
+  width: 100%;
+  max-width: 340px;
   height: auto;
-  border-radius: 12px;
+  border-radius: 14px;
 }
 .story-stats {
   display: grid;
@@ -2517,10 +2517,10 @@ input, select, textarea { font-family: inherit; }
   margin-bottom: 32px;
 }
 .footer__logo {
-  height: 44px;
-  width: 44px;
-  border-radius: 10px;
-  mix-blend-mode: multiply;
+  height: 36px;
+  width: auto;
+  max-width: 185px;
+  object-fit: contain;
   margin-bottom: 12px;
 }
 .footer__desc {

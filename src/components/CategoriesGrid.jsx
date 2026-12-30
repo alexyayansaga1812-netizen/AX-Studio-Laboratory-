@@ -55,7 +55,7 @@ export default function CategoriesGrid({ categories, products, onSelectCategory,
                 Ver packs <ArrowRight size={14} />
               </span>
             </div>
-            <img src={packImg} alt="Paquetes AX Studio Laboratory" className="promo-card__img" loading="lazy" />
+            <img src={packImg} alt="Paquetes 4U-ONE Multibrand Store" className="promo-card__img" loading="lazy" />
           </button>
 
           <button
@@ -64,14 +64,14 @@ export default function CategoriesGrid({ categories, products, onSelectCategory,
             onClick={onOpenApparel}
           >
             <div className="promo-card__text">
-              <span className="promo-card__eyebrow">🧪 Esencia original</span>
-              <span className="promo-card__title">AX Studio Ropa &amp; DROP</span>
+              <span className="promo-card__eyebrow">✨ Wear Your Style</span>
+              <span className="promo-card__title">4U-ONE Ropa &amp; DROP</span>
               <span className="promo-card__sub">Sudaderas, playeras y oversize personalizadas</span>
               <span className="promo-card__cta">
-                Ir a AX Ropa <ArrowRight size={14} />
+                Ir a 4U-ONE Ropa <ArrowRight size={14} />
               </span>
             </div>
-            <img src="/assets/logo-dark.png" alt="AX Studio Laboratory Ropa" className="promo-card__img" loading="lazy" />
+            <img src="/assets/logo-4u-one.png" alt="4U-ONE Ropa" className="promo-card__img" style={{ objectFit: 'contain', background: '#ffffff', padding: '10px' }} loading="lazy" />
           </button>
         </div>
 

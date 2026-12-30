@@ -26,7 +26,7 @@ const BENEFITS = [
 
 export default function TrustBar() {
   return (
-    <section className="trust-section" aria-label="Beneficios AX Studio Laboratory">
+    <section className="trust-section" aria-label="Beneficios 4U-ONE Multibrand Store">
       <div className="container">
         <div className="trust-grid">
           {BENEFITS.map((item) => {

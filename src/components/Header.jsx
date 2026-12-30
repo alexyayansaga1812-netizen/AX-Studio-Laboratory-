@@ -60,24 +60,24 @@ export default function Header({ cartCount, onCartClick, onSearchSubmit, onSelec
       <div className="announcement-bar" role="region" aria-label="Anuncio promocional">
         <span className="announcement-bar__inner">
           <Truck size={15} />
-          <em><strong>¡Envíos gratis en compras +$2,099!</strong> — Código -5%: AXLAB</em>
+          <em><strong>¡Envíos gratis en compras +$2,099!</strong> — Código -5%: 4UONE</em>
         </span>
       </div>
 
       {/* Header principal */}
       <header className={`site-header${scrolled ? ' scrolled' : ''}`} role="banner">
         <div className="container header__inner">
-          {/* Logo + Nombre AX Studio Laboratory */}
-          <a href="#inicio" className="header__brand" aria-label="AX Studio Laboratory — Inicio">
+          {/* Logo + Nombre 4U-ONE Multibrand Store */}
+          <a href="#inicio" className="header__brand" aria-label="4U-ONE Multibrand Store — Inicio">
             <img
-              src="/assets/logo-dark.png"
-              alt="AX Studio Laboratory"
+              src="/assets/logo-4u-one.png"
+              alt="4U-ONE®"
               className="header__logo"
               id="header-logo"
             />
             <span className="header__brand-text">
-              <span className="header__brand-name">AX Studio Laboratory</span>
-              <span className="header__brand-sub">Mayoreo &amp; Ropa Urbana</span>
+              <span className="header__brand-name">MULTIBRAND STORE</span>
+              <span className="header__brand-sub">Wear Your Style</span>
             </span>
           </a>
 
@@ -96,7 +96,7 @@ export default function Header({ cartCount, onCartClick, onSearchSubmit, onSelec
               Paquetes
             </button>
             <button type="button" className="header__nav-link highlight" onClick={() => jumpTo('ax-apparel')}>
-              AX Ropa &amp; Drop
+              4U-ONE Ropa &amp; Drop
             </button>
             <button type="button" className="header__nav-link" onClick={() => jumpTo('historia')}>
               Historia

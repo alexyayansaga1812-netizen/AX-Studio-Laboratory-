@@ -33,7 +33,7 @@ export default function DropSection() {
       </div>
 
       {/* Título */}
-      <h2 className="drop-title" aria-label="Drop — AX Studio Laboratory">
+      <h2 className="drop-title" aria-label="Drop — 4U-ONE Multibrand Store">
         <span className="drop-word-ax">AX</span>
         DROP
       </h2>

@@ -235,7 +235,7 @@ export default function App() {
           <div className="container" style={{ paddingTop: 48, paddingBottom: 24 }}>
             <div className="sec__head" style={{ marginBottom: 0 }}>
               <div>
-                <span className="sec__eyebrow">🧪 AX Studio Laboratory Original</span>
+                <span className="sec__eyebrow">✨ 4U-ONE® Wear Your Style</span>
                 <h2 className="sec__title">Nuestra Línea de Ropa &amp; DROP</h2>
                 <p className="sec__subtitle">
                   Diseño urbano experimental: DROP próximo, sudaderas, playeras y oversize personalizadas.

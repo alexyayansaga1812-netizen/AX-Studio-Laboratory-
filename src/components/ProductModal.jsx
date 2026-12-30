@@ -41,7 +41,7 @@ export default function ProductModal({ product, onClose, onAddToCart }) {
 
   const handleDirectWhatsApp = () => {
     const lines = [
-      '🛍️ *PEDIDO — AX STUDIO LABORATORY*',
+      '🛍️ *PEDIDO — 4U-ONE MULTIBRAND STORE*',
       '─────────────────',
       `📦 Producto: ${product.t}`,
       selectedVar ? `🔹 Variante: ${selectedVar}` : null,
